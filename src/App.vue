@@ -1,20 +1,19 @@
 <template>
   <div class="app">
-    <BaseSelect></BaseSelect>
+    <h4>父组件 -- <button>获取组件实例</button></h4>
+    <BaseForm></BaseForm>
   </div>
 </template>
 
 <script>
-import BaseSelect from './components/BaseSelect.vue'
+import BaseForm from './components/BaseForm.vue'
 export default {
-  data() {
-    return {
-      selectId: '102',
-    }
-  },
   components: {
-    BaseSelect,
+    BaseForm,
   },
+  methods: {
+   
+  }
 }
 </script>
 

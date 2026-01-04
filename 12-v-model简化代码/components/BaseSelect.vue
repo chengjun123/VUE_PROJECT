@@ -1,6 +1,8 @@
 <template>
   <div>
-    <select>
+    <select :value="cityId"
+            @change="handleChange"
+    >
       <option value="101">北京</option>
       <option value="102">上海</option>
       <option value="103">武汉</option>
@@ -12,7 +14,15 @@
 
 <script>
 export default {
-  
+  props: {
+    value: String
+  },
+  methods: {
+    handleChange(e){
+      this.$emit('input',e.target.value)
+      console.log(e.target.value)
+    }
+  }
 }
 </script>
 
